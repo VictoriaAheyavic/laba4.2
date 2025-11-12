@@ -1,0 +1,65 @@
+* {
+   font-family: Verdana; 
+   font-size: x-large;
+}
+
+h1 {
+    color: rgb(255, 0, 0);
+}
+
+.nav-list li:nth-child(1) .link { 
+    color: rgb(0, 192, 0); 
+}
+
+.special-link {
+    color: rgb(0, 123, 255);
+}
+
+.nav-list li:nth-child(3) .link { 
+    color: rgb(200, 197, 0); 
+}
+
+#first-post {
+    color: rgb(255, 145, 0)
+}
+
+.content article:nth-child(2) {
+    color:rgb(162, 0, 255)
+}
+
+.widget  h3 {
+    color: rgb(255, 0, 195);
+}
+
+.color-list li:nth-child(1) {
+    color: rgb(122, 122, 122);
+}
+
+.color-list li:nth-child(2) {
+    color: rgb(71, 44, 28);
+}
+
+.highlighted {
+    color: rgb(0, 0, 0);
+}
+
+.widget.important-widget  h3 {
+    color: rgb(181, 34, 34);
+}
+
+.widget.important-widget  h3 + p {
+    color: rgb(181, 34, 34);
+}
+
+[placeholder="Белый"] {
+    color: rgb(83, 82, 82);
+}
+
+input::placeholder {
+    color: rgb(255, 255, 255);
+    background-color: rgb(26, 76, 130);
+}
+
+[type="submit"] {
+    color:rgb(0, 0, 0)
+}
